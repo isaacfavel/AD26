@@ -17,10 +17,10 @@ eInicio:
     mov ax,@DATA
     mov ds,ax
 
-    Pintar 0000h,1814h,57h
-    Pintar 0014h,1828h,48h
-    Pintar 0028h,183Ch,23h
-    Pintar 003Ch,184Fh,32h
+    Pintar 0000h,1814h,60h
+    Pintar 0014h,1828h,40h
+    Pintar 0028h,183Ch,20h
+    Pintar 003Ch,184Fh,30h
 
         mov ah,08h
         int 21h
