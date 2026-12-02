@@ -29,6 +29,9 @@ eInicio:
     Pintar 0628h,062Dh,70h
     Pintar 0928h,092Ah,70h
     
+
+
+
     mov ah,09h
     mov dx,offset cNombre
     int 21h
