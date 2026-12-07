@@ -33,19 +33,22 @@ eInicio:
     Imprimir cDescrip
     ReadKey
     
-    Dibujar 27h,0000h,061Ah
+    Dibujar 27h,0000h,0610h
     ReadKey
 
     eDesplaza:
-        ;Dibujar 07h,cx,dx
-        add cl,09h
         add dl,09h
-        Dibujar 27h,cx,dx
+        Dibujar 70h,cx,dx
         ReadKey
         cmp dl,4Fh
-        cmp cl,18h
         jb eDesplaza
 
+        add ch,06h
+        add dh,06h
+        mov dl,10h
+
+        cmp cl,18h
+        jb eDesplaza
 
         Imprimir cFinProg
         ReadKey
